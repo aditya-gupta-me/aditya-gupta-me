@@ -7,7 +7,7 @@ I write about software engineering, AI, and other things I learn along the way.
 
 Open to full-stack engineering roles.
 
-[Portfolio](https://www.adityaguptadev.me) · 
+[Portfolio](https://www.adityagupta.me) · 
 [Blog](https://aditya-gupta-dev.medium.com) · 
 [LinkedIn](https://linkedin.com/in/aditya-gupta-irl) · 
 [Email](mailto:aditya.gupta.leads@gmail.com)
